@@ -14,4 +14,8 @@ public class ViewerLoginResponseDTO {
 
     private Role role;
 
+    private String token;
+
+    private String tokenType;
+
 }

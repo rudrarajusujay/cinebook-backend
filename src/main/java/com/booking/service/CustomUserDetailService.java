@@ -19,6 +19,7 @@ public class CustomUserDetailService implements UserDetailsService {
 
         Viewer viewer = viewerRepository.findByUsername(username)
                 .orElseThrow(() -> new UsernameNotFoundException("User Not Found"));
+
         return User.builder()
                 .username(viewer.getUsername())
                 .password(viewer.getPassword())

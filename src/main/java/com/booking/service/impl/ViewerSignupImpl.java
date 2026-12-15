@@ -35,8 +35,6 @@ public class ViewerSignupImpl implements ViewerSignup {
 
         Viewer savedViewer = viewerRepository.save(viewer);
 
-        ViewerResponseDTO viewerResponseDTO = new ViewerResponseDTO();
-
         return ViewerResponseDTO.builder()
                 .userId(savedViewer.getUserId())
                 .username(savedViewer.getUsername())
